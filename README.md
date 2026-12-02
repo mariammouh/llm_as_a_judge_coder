@@ -5,7 +5,7 @@
 [![Benchmarks](https://img.shields.io/badge/Benchmarks-HumanEval%20%7C%20BigCodeBench--Hard-orange)](https://evalplus.github.io/bigcodebench.html)
 
 **ENSIASD - Data Science, Big Data & Artificial Intelligence (Academic Project - November 2026)**  
-**Repository:** [https://github.com/mariammouh/llm_as_a_udge_coder](https://github.com/mariammouh/llm_as_a_udge_coder)
+
 
 ---
 
